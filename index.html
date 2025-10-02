@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotéis com Vista para o Mar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f0f8ff;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(to right, #0288d1, #26c6da);
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+    .search-box {
+      background: white;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 900px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    input, select, button {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    button {
+      background: #0288d1;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #026aa7;
+    }
+    .hotel-list {
+      max-width: 1200px;
+      margin: 30px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 0 15px;
+    }
+    .hotel-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .hotel-card:hover {
+      transform: scale(1.03);
+    }
+    .hotel-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .hotel-info {
+      padding: 15px;
+    }
+    .hotel-info h3 {
+      margin: 0 0 10px;
+      color: #0288d1;
+    }
+    .hotel-info p {
+      margin: 5px 0;
+      font-size: 14px;
+      color: #555;
+    }
+    .price {
+      font-weight: bold;
+      color: #00796b;
+      margin-top: 5px;
+    }
+    .available, .time, .description {
+      font-size: 13px;
+      margin-top: 3px;
+    }
+    .time {
+      color: #d32f2f;
+    }
+    .description {
+      color: #444;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hotéis com Vista para o Mar</h1>
+    <p>Encontre o hotel ideal com todas as informações que você precisa</p>
+  </header>
+
+  <section class="search-box">
+    <input type="text" placeholder="Destino">
+    <input type="date">
+    <input type="date">
+    <select>
+      <option>1 Hóspede</option>
+      <option>2 Hóspedes</option>
+      <option>3 Hóspedes</option>
+      <option>4+ Hóspedes</option>
+    </select>
+    <button>Buscar</button>
+  </section>
+
+  <section class="hotel-list">
+    
+    <div class="hotel-card">
+      <img src="https://picsum.photos/500/300?random=201" alt="Hotel Copacabana">
+      <div class="hotel-info">
+        <h3>Hotel Paraíso Azul</h3>
+        <p>Vista para a Praia de Copacabana, Rio de Janeiro</p>
+        <p class="price">R$ 450 / noite</p>
+        <p class="available">Disponíveis: 5 quartos</p>
+        <p class="time">Check-in: 14h | Check-out: 12h</p>
+        <p class="description">Hotel aconchegante, perfeito para férias em família ou casal.</p>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <img src="https://picsum.photos/500/300?random=202" alt="Porto de Galinhas">
+      <div class="hotel-info">
+        <h3>Resort Mar do Sol</h3>
+        <p>Beira-mar em Porto de Galinhas, Pernambuco</p>
+        <p class="price">R$ 680 / noite</p>
+        <p class="available">Disponíveis: 8 quartos</p>
+        <p class="time">Check-in: 15h | Check-out: 11h</p>
+        <p class="description">Resort completo com piscina, restaurante e atividades para crianças.</p>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <img src="https://picsum.photos/500/300?random=203" alt="Arraial do Cabo">
+      <div class="hotel-info">
+        <h3>Pousada Costa Dourada</h3>
+        <p>Vista para o mar em Arraial do Cabo, RJ</p>
+        <p class="price">R$ 320 / noite</p>
+        <p class="available">Disponíveis: 3 quartos</p>
+        <p class="time">Check-in: 13h | Check-out: 12h</p>
+        <p class="description">Ambiente familiar com acesso direto à praia e café da manhã incluso.</p>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <img src="https://picsum.photos/500/300?random=204" alt="Fernando de Noronha">
+      <div class="hotel-info">
+        <h3>Eco Noronha</h3>
+        <p>Hospedagem sustentável em Fernando de Noronha</p>
+        <p class="price">R$ 950 / noite</p>
+        <p class="available">Disponíveis: 2 quartos</p>
+        <p class="time">Check-in: 14h | Check-out: 12h</p>
+        <p class="description">Hotel ecológico, perfeito para quem ama natureza e tranquilidade.</p>
+      </div>
+    </div>
